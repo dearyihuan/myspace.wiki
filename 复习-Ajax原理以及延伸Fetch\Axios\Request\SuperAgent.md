@@ -238,7 +238,7 @@ loadCommentsFromServer: function() {
 
 ### Fetch API--Fetch 是一个新的，简单的，标准化的API，旨在统一Web通信机制，并替代XMLHttpRequest
 
-fetch已被主流浏览器所支持
+[fetch](https://github.com/github/fetch)已被主流浏览器所支持
 
 ```js
 
