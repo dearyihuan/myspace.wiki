@@ -17,7 +17,7 @@ XML (作为转换数据的格式)
 
 ```js
 
-1. jQuery.get(...)
+1.jQuery.get(...)
        所有参数：
               url: 待载入页面的URL地址
              data: 待发送 Key/value 参数。
@@ -294,3 +294,16 @@ loadCommentsFromServer: function() {
 }
 
 ```
+
+### Request--是一个在思想上追求极简设计的JS库
+
+```js
+loadCommentsFromServer: function() {
+    request(this.props.url, function(err, response, body){
+        // 在这儿实现 setState
+    });
+}
+```
+
+### [SuperAgent](https://visionmedia.github.io/superagent/)--是一个轻量级的 AJAX API 库
+
