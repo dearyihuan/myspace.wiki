@@ -17,7 +17,7 @@ XML (作为转换数据的格式)
 
 ```js
 
-1.jQuery.get(...)
+1. jQuery.get(...)
        所有参数：
               url: 待载入页面的URL地址
              data: 待发送 Key/value 参数。
@@ -291,6 +291,26 @@ loadCommentsFromServer: function() {
     }).catch(function(error){
         // 处理请求出错的情况
     });
+
+    axios.post('/user', {
+        firstName: 'Fred',
+        lastName: 'Flintstone'
+    })
+    .then(function (response) {
+        console.log(response);
+    })
+    .catch(function (error) {
+        console.log(error);
+    });
+
+    axios({
+        method: 'post',
+        url: '/user/12345',
+        data: {
+            firstName: 'Fred',
+            lastName: 'Flintstone'
+        }
+    });
 }
 
 ```
@@ -306,4 +326,8 @@ loadCommentsFromServer: function() {
 ```
 
 ### [SuperAgent](https://visionmedia.github.io/superagent/)--是一个轻量级的 AJAX API 库
+
+参考资料
+
+https://blog.csdn.net/ZYC88888/article/details/82531610
 
